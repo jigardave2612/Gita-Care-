@@ -1,1 +1,5 @@
-# Gita-Care-
+The datasets analysed during this study are publicly available on Kaggle and were used under the terms of their respective licences [confirm each licence]:
+• Emotion classification: “Emotions dataset for NLP” (praveengovi/emotions-dataset-for-nlp), 20,000 English texts with six emotion labels, used in its original 16,000/2,000/2,000 train/validation/test split.
+• Student distress: “Students Anxiety and Depression Dataset” (sahasourav17/students-anxiety-and-depression-dataset), 6,893 records after cleaning, split 80/10/10 with stratification and a fixed random seed of 42.
+• Knowledge base: “Bhagwad Gita Dataset” (a2m2a2n2/bhagwad-gita-dataset), 701 verse entries with English meanings.
+Software versions (Python 3.13.16, PyTorch 2.11.0+cu130), hardware (NVIDIA Tesla T4 GPU) and all hyperparameters are reported in Appendix Table A1. The pre-trained models used are distilbert-base-uncased and all-MiniLM-L6-v2. The trained classifier weights, the verse index, the inference code and the crisis-pattern definitions are available at [repository URL or DOI, e.g. GitHub/Zenodo]. The 60-message crisis probe set is provided as Supplementary File [number]. [If any of these are not shared, replace with: “These materials are available from the corresponding author on reasonable request.”]
