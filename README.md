@@ -1,4 +1,4 @@
-The datasets analysed during this study are publicly available on Kaggle and were used under the terms of their respective licences [confirm each licence]:
+The datasets analysed during this study are publicly available on Kaggle and were used under the terms of their respective licences:
 • Emotion classification: “Emotions dataset for NLP” (praveengovi/emotions-dataset-for-nlp), 20,000 English texts with six emotion labels, used in its original 16,000/2,000/2,000 train/validation/test split.
 • Student distress: “Students Anxiety and Depression Dataset” (sahasourav17/students-anxiety-and-depression-dataset), 6,893 records after cleaning, split 80/10/10 with stratification and a fixed random seed of 42.
 • Knowledge base: “Bhagwad Gita Dataset” (a2m2a2n2/bhagwad-gita-dataset), 701 verse entries with English meanings.
